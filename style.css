@@ -1,0 +1,11 @@
+:root {
+  --main-font: "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+}
+section {
+  font-family: var(--main-font);
+}
+@media print {
+  @page { size: A4 landscape; margin: 12mm; }
+  section { padding: 10mm !important; }
+  header, footer { display: none !important; }
+}
